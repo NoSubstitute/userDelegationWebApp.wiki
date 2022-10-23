@@ -1,5 +1,3 @@
-Welcome to the userDelegationWebApp wiki!
-
 # userDelegationWebApp
 ## Manage Gmail Delegates easily and safely - Add, Delete & List delegates
 
