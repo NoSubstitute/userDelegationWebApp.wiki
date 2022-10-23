@@ -1,6 +1,10 @@
 Welcome to the userDelegationWebApp wiki!
 
-# userDelegation is a script to manage Gmail Delegates in a Google Sheet - Add, Delete & List delegates
+# userDelegationWebApp is a web app to manage Gmail Delegates - Add, Delete & List delegates
+
+With a web app you can control who has access, and can hide the service account secrets.
+
+This web app controls who is trying to access, and also requires a password.
 
 ## [Preparation](https://github.com/NoSubstitute/userDelegationwebApp/wiki/0.-Preparation) - you need to walk through these steps before using the script.
 
