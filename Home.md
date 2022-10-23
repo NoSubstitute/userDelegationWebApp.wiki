@@ -1,6 +1,6 @@
 Welcome to the userDelegationWebApp wiki!
 
-# userDelegationWebApp manages Gmail Delegates - Add, Delete & List delegates
+# userDelegationWebApp can manage Gmail Delegates - Add, Delete & List delegates
 
 With a web app you can control who has access, and can hide the service account secrets.
 
