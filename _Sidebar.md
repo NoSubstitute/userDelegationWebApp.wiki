@@ -9,7 +9,9 @@ Please, read the documentation - All of A & B must be done before it can be run 
 
 - [B - Authorise service account domain wide](https://github.com/NoSubstitute/userDelegationWebApp/wiki/7.-Authorise-the-service-account-domain-wide)<br>
 
-- [C - Run the script for the first time](https://github.com/NoSubstitute/userDelegationWebApp/wiki/8.-Run-the-script)
+- [C - Deploy the web app](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Deploy-the-web-app)<br>
+
+- [D - Run the web app for the first time](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Run-the-web-app)
 
 - [How to use userDelegationWebApp](https://github.com/NoSubstitute/userDelegationWebApp/wiki/How-to-use-userDelegationWebApp)
 
