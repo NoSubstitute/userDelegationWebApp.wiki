@@ -66,7 +66,7 @@ Each deployment has their own unique URL. Admins can’t use someone else’s UR
 
 ## Step 3 - Add the OAuth 2 client ID to _API Access Control_, _Domain Wide Delegation_
 1. Open the [service account page](https://console.cloud.google.com/iam-admin/serviceaccounts) again. Copy the OAuth 2 client ID for the new account.
-2. Open DwD in Google admin console. Click _Add new_.
+2. Open [DwD in Google admin console](https://admin.google.com/ac/owl/domainwidedelegation). Click _Add new_.
 3. Paste the client ID into the field for Client ID.
 4. Then copy the scopes below and paste them into the field for OAuth scopes.
 
