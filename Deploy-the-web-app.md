@@ -8,7 +8,7 @@ Each userDelegation admin needs their own service account, so their actions are 
 ### Open [Service Accounts in developer console](https://console.cloud.google.com/iam-admin/serviceaccounts).
 The name syntax matters as the length is restricted. Don't use dots or spaces, dash is fine.
 
-`userDelegation-new-admin-221211`
+`userDelegation-new-admin-221222`
 
 That translates to _name of application - username reference - date of creation_<br>
 There is also a description for each service account, and it looks like this.
@@ -32,16 +32,19 @@ Close it.
 ## Step 2 - Replace the service account credentials in the web app script
 
 1. Open the userDelegation Apps Script.
-2. Open/Click secrets.gs in the left menu. There may already be credentials from previous deployments. We will now replace them.
-3. On line 8, replace the private_key_id with the new value from line 4 in the JSON file.<br>
+2. Open/Click _secrets.gs_ in the left menu. There may already be credentials from previous deployments. We will now replace them.
+3. On line 8, replace the **private_key_id** with the new value from line 4 in the JSON file.<br>
 This is for reference only, it has no functionality.
-4. On line 12, replace the very long private_key from line 5 in the JSON file.<br>
+4. On line 12, replace the very long **private_key** from line 5 in the JSON file.<br>
 Make sure to replace everything between the quotation marks. Do note that in the script they are single quotes, but in the JSON they are double. Do not replace the quotes in the script. Do not replace the entire line! Only the private key.
-5. On line 13, replace the client_email from line 6 in the JSON file.
-
-### Open/click code.gs in the left menu.
-On line 2 replace the email address with the address to the new userDelegation admin.<br>
+5. On line 13, replace the **client_email** from line 6 in the JSON file.
+6. Open/click code.gs in the left menu.
+7. On line 2 replace the email address with the address to the new userDelegation admin.<br>
 This code will verify that the user trying to access the userDelegation web app is actually logged into the listed account.
+8. Set a new password for the new admin.
+
+### The above settings (7 & 8) are the security features of this web app, as without them anyone with the URL to the web app can list and manage delegations in your domain. You may choose to use only the user verification. If so, remove the second half of the IF line.
+` && e.parameter.key == "SomePasswordHere"`
 
 ### Save the project (click the save icon).
 
