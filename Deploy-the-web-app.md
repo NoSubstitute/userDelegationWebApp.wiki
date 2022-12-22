@@ -1,4 +1,4 @@
-# ow to deploy and re-deploy userDelegation to new admin/s
+# How to deploy and re-deploy userDelegation to new admin/s
 
 NOTE: This deployment process will only work for users with necessary (Editor) access to the project.
 
