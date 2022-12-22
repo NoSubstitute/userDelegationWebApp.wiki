@@ -10,6 +10,7 @@ Please, read the documentation - All of A, B & C must be done before it can be r
 - [B - Authorise service account domain wide](https://github.com/NoSubstitute/userDelegationWebApp/wiki/b.-Authorise-the-service-account-domain-wide)<br>
 
 - [C - Deploy the web app](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Deploy-the-web-app)<br>
+ [1. Re-deploy web app for a new admin](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Re-deploy-web-app-for-a-new-admin)
 
 - [D - Run the web app for the first time](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Run-the-web-app)
 
