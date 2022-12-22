@@ -7,7 +7,7 @@ Please, read the documentation - All of A, B & C must be done before it can be r
  [5. Assign project to your script](https://github.com/NoSubstitute/userDelegationWebApp/wiki/5.-Assign-project-to-your-script)<br>
  [6. Get Service Account JSON keys](https://github.com/NoSubstitute/userDelegationWebApp/wiki/6.-Get-service-account-JSON-keys)<br>
 
-- [B - Authorise service account domain wide](https://github.com/NoSubstitute/userDelegationWebApp/wiki/7.-Authorise-the-service-account-domain-wide)<br>
+- [B - Authorise service account domain wide](https://github.com/NoSubstitute/userDelegationWebApp/wiki/b.-Authorise-the-service-account-domain-wide)<br>
 
 - [C - Deploy the web app](https://github.com/NoSubstitute/userDelegationWebApp/wiki/Deploy-the-web-app)<br>
 
